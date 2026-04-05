@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPhone 14 Simülasyonu</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="phone-container">
+        <!-- Telefonun fiziksel kısımları (butonlar vs) CSS ile pseudo elementlerden gelecek -->
+        
+        <div class="screen">
+            <!-- Üst Çubuk (Status Bar) -->
+            <div class="status-bar">
+                <div class="time" id="status-time">09:41</div>
+                <div class="dynamic-island">
+                    <div class="camera-lens"></div>
+                </div>
+                <div class="status-icons">
+                    <i class="ph-fill ph-cell-signal-full"></i>
+                    <i class="ph-bold ph-wifi-high"></i>
+                    <i class="ph-fill ph-battery-full"></i>
+                </div>
+            </div>
+
+            <!-- Kilit Ekranı -->
+            <div class="screen-content active" id="lock-screen">
+                <div class="lock-icon">
+                    <i class="ph-fill ph-lock-key"></i>
+                </div>
+                <div class="lock-time" id="lock-time">09:41</div>
+                <div class="lock-date" id="lock-date">5 Nisan Cuma</div>
+                
+                <div class="notifications">
+                    <!-- Boş Bildirim Alanı -->
+                </div>
+
+                <div class="swipe-to-unlock">
+                    Yukarı kaydırılarak açılır
+                </div>
+                
+                <div class="lock-bottom-shortcuts">
+                    <div class="shortcut-btn"><i class="ph-fill ph-flashlight"></i></div>
+                    <div class="shortcut-btn"><i class="ph-fill ph-camera"></i></div>
+                </div>
+            </div>
+
+            <!-- Ana Ekran (Home Screen) -->
+            <div class="screen-content" id="home-screen">
+                <div class="apps-grid">
+                    <!-- YouTube İkonu -->
+                    <div class="app-icon-wrapper" data-app="youtube">
+                        <div class="app-icon youtube-icon">
+                            <i class="ph-fill ph-youtube-logo"></i>
+                        </div>
+                        <span class="app-name">YouTube</span>
+                    </div>
+                    
+                    <!-- Instagram İkonu -->
+                    <div class="app-icon-wrapper" data-app="instagram">
+                        <div class="app-icon instagram-icon">
+                            <i class="ph-bold ph-instagram-logo"></i>
+                        </div>
+                        <span class="app-name">Instagram</span>
+                    </div>
+
+                    <!-- Diğer sahte uygulamalar (süs için) -->
+                    <div class="app-icon-wrapper">
+                        <div class="app-icon generic-icon" style="background: #25D366; color: white;">
+                            <i class="ph-fill ph-whatsapp-logo"></i>
+                        </div>
+                        <span class="app-name">WhatsApp</span>
+                    </div>
+                    <div class="app-icon-wrapper">
+                        <div class="app-icon generic-icon" style="background: #1DA1F2; color: white;">
+                            <i class="ph-fill ph-twitter-logo"></i>
+                        </div>
+                        <span class="app-name">Twitter</span>
+                    </div>
+                </div>
+
+                <!-- Alt Dock -->
+                <div class="dock">
+                    <div class="app-icon-wrapper" data-app="phone">
+                        <div class="app-icon generic-icon dock-icon" style="background: #34C759; color: white;">
+                            <i class="ph-fill ph-phone"></i>
+                        </div>
+                    </div>
+                    <div class="app-icon-wrapper" data-app="browser">
+                        <div class="app-icon generic-icon dock-icon" style="background: #007AFF; color: white;">
+                            <i class="ph-fill ph-browser"></i>
+                        </div>
+                    </div>
+                    <div class="app-icon-wrapper" data-app="mail">
+                        <div class="app-icon generic-icon dock-icon" style="background: #FF3B30; color: white;">
+                            <i class="ph-fill ph-envelope-simple"></i>
+                        </div>
+                    </div>
+                    <div class="app-icon-wrapper" data-app="music">
+                        <div class="app-icon generic-icon dock-icon" style="background: #5856D6; color: white;">
+                            <i class="ph-fill ph-music-note"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- YouTube Uygulama Ekranı -->
+            <div class="app-window" id="app-youtube">
+                <div class="youtube-header">
+                    <i class="ph-fill ph-youtube-logo" style="color: red; font-size: 28px;"></i>
+                    <span style="font-weight: 700; font-size: 18px; margin-left:8px; letter-spacing:-0.5px;">YouTube</span>
+                    <div class="spacer"></div>
+                    <i class="ph ph-screencast"></i>
+                    <i class="ph ph-bell"></i>
+                    <i class="ph ph-magnifying-glass"></i>
+                    <div class="profile-pic"></div>
+                </div>
+                <div class="youtube-categories">
+                    <div class="category active">Tümü</div>
+                    <div class="category">Oyun</div>
+                    <div class="category">Müzik</div>
+                    <div class="category">Canlı</div>
+                </div>
+                <div class="youtube-feed">
+                    <!-- Video Kartı 1 -->
+                    <div class="video-card">
+                        <div class="thumbnail">
+                            <span class="duration">10:04</span>
+                        </div>
+                        <div class="video-info">
+                            <div class="channel-pic"></div>
+                            <div class="text-info">
+                                <h3>Mükemmel 3D Kodlama Eğitimi - 2026</h3>
+                                <p>Antigravity AI • 1.2M görüntülenme • 2 gün önce</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Video Kartı 2 -->
+                    <div class="video-card">
+                        <div class="thumbnail" style="background: #444;">
+                            <span class="duration">05:22</span>
+                        </div>
+                        <div class="video-info">
+                            <div class="channel-pic" style="background: #777;"></div>
+                            <div class="text-info">
+                                <h3>iPhone 14 Web Simülatörü Nasıl Yapılır?</h3>
+                                <p>Frontend Ustası • 450B görüntülenme • 5 saat önce</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="youtube-bottom-nav">
+                    <div class="nav-item active"><i class="ph-fill ph-house"></i><span>Ana Sayfa</span></div>
+                    <div class="nav-item"><i class="ph ph-youtube-logo"></i><span>Shorts</span></div>
+                    <div class="nav-item add-btn"><i class="ph ph-plus-circle"></i></div>
+                    <div class="nav-item"><i class="ph ph-play-circle"></i><span>Abonelikler</span></div>
+                    <div class="nav-item"><i class="ph ph-user"></i><span>Sen</span></div>
+                </div>
+            </div>
+
+            <!-- Instagram Uygulama Ekranı -->
+            <div class="app-window" id="app-instagram">
+                <div class="instagram-header">
+                    <div class="logo">Instagram</div>
+                    <div class="spacer"></div>
+                    <i class="ph ph-heart"></i>
+                    <i class="ph ph-chat-circle"></i>
+                </div>
+                <div class="instagram-stories">
+                    <div class="story"><div class="story-ring"><div class="story-pic"></div></div><span>Hikayen</span></div>
+                    <div class="story"><div class="story-ring active"><div class="story-pic" style="background:#555;"></div></div><span>ahmet</span></div>
+                    <div class="story"><div class="story-ring active"><div class="story-pic" style="background:#888;"></div></div><span>ayse</span></div>
+                    <div class="story"><div class="story-ring active"><div class="story-pic" style="background:#999;"></div></div><span>mehmet</span></div>
+                </div>
+                <div class="instagram-feed">
+                    <div class="post">
+                        <div class="post-header">
+                            <div class="post-user-pic"></div>
+                            <span class="post-username">design_master</span>
+                            <i class="ph ph-dots-three" style="margin-left: auto;"></i>
+                        </div>
+                        <div class="post-image"></div>
+                        <div class="post-actions">
+                            <i class="ph ph-heart"></i>
+                            <i class="ph ph-chat-circle"></i>
+                            <i class="ph ph-paper-plane-tilt"></i>
+                            <i class="ph ph-bookmark" style="margin-left:auto;"></i>
+                        </div>
+                        <div class="post-likes">1,452 beğenme</div>
+                        <div class="post-caption"><strong>design_master</strong> Bu 3 boyutlu tasarım gerçekten harika görünüyor! 🔥 #tasarım #css3d</div>
+                    </div>
+                </div>
+                <div class="instagram-bottom-nav">
+                    <div class="nav-item"><i class="ph-fill ph-house"></i></div>
+                    <div class="nav-item"><i class="ph ph-magnifying-glass"></i></div>
+                    <div class="nav-item"><i class="ph ph-plus-square"></i></div>
+                    <div class="nav-item"><i class="ph ph-video-camera"></i></div>
+                    <div class="nav-item"><div class="profile-mini"></div></div>
+                </div>
+            </div>
+
+            <!-- Browser (Safari) Uygulama Ekranı -->
+            <div class="app-window" id="app-browser" style="background: #fff; color: #000;">
+                <div class="browser-header" style="display: flex; align-items: center; padding: 10px 15px; padding-top: 44px; background: #f8f8f8; border-bottom: 1px solid #ddd;">
+                    <i class="ph ph-text-aa" style="font-size: 20px; color: #007AFF;"></i>
+                    <div style="flex: 1; margin: 0 10px; background: #e9e9eb; border-radius: 12px; height: 36px; display: flex; align-items: center; padding: 0 10px; justify-content: center;">
+                        <i class="ph-fill ph-lock-key" style="font-size: 12px; margin-right: 5px; color: #555;"></i>
+                        <span style="font-size: 14px; color: #000;">wikipedia.org</span>
+                    </div>
+                    <i class="ph ph-arrows-clockwise" style="font-size: 20px; color: #007AFF;"></i>
+                </div>
+                <div class="browser-content" style="height: calc(100% - 140px); width: 100%; background: #fff;">
+                    <iframe src="https://tr.wikipedia.org/wiki/Anasayfa" style="width: 100%; height: 100%; border: none;"></iframe>
+                </div>
+                <div class="browser-bottom-nav" style="position: absolute; bottom: 0; width: 100%; height: 60px; background: rgba(248, 248, 248, 0.9); border-top: 1px solid #ddd; backdrop-filter: blur(10px); display: flex; justify-content: space-between; align-items: center; padding: 0 20px; padding-bottom: 5px;">
+                    <i class="ph ph-caret-left" style="font-size: 24px; color: #d1d1d6;"></i>
+                    <i class="ph ph-caret-right" style="font-size: 24px; color: #d1d1d6;"></i>
+                    <i class="ph ph-export" style="font-size: 24px; color: #007AFF;"></i>
+                    <i class="ph ph-book-open" style="font-size: 24px; color: #007AFF;"></i>
+                    <i class="ph ph-squares-four" style="font-size: 24px; color: #007AFF;"></i>
+                </div>
+            </div>
+
+            <!-- Home Bar (Alttaki çizgi) -->
+            <div class="home-bar-container" id="home-bar">
+                <div class="home-bar"></div>
+            </div>
+            
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
